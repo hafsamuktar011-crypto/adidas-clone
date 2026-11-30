@@ -1,0 +1,8 @@
+| Order | Module | Reason |
+|---|---|---|
+| 1 | User | Establish authentication |
+| 2 | Category | Organize products |
+| 3 | Product | Display products on the homepage |
+| 4 | Wishlist | Implement heart functionality |
+| 5 | Cart | Implement shopping bag |
+| 6 | Banner | Manage promotional content |
