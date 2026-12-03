@@ -1,8 +1,89 @@
 | Order | Module | Reason |
-|---|---|---|
-| 1 | User | Establish authentication |
-| 2 | Category | Organize products |
-| 3 | Product | Display products on the homepage |
-| 4 | Wishlist | Implement heart functionality |
-| 5 | Cart | Implement shopping bag |
-| 6 | Banner | Manage promotional content |
+|-------|---------|----------|
+| 1 |      User | Establish authentication |
+| 2 |      Category                | Organize products |
+| 3 |      Product                | Display products on the homepage |
+| 4 |      Wishlist                | Implement heart functionality |
+| 5 |      Cart        |                Implement shopping bag |
+| 6 |      Banner                  |        Manage promotional content |
+
+API ENDPOINTS
+
+| Module | Method | Endpoint | Purpose |
+|---|---|---|---|
+| User | POST | /api/users/register | Register |
+| User | POST | /api/users/login | Login |
+| User | GET | /api/users/profile | Get profile |
+| Product | GET | /api/products | Get products |
+| Product | GET | /api/products/:id | Get single product |
+| Product | POST | /api/products | Create product |
+| Product | PUT | /api/products/:id | Update product |
+| Product | DELETE | /api/products/:id | Delete product |
+| Category | GET | /api/categories | Get categories |
+| Wishlist | POST | /api/wishlist | Add wishlist item |
+| Wishlist | GET | /api/wishlist | Get wishlist |
+| Wishlist | DELETE | /api/wishlist/:id | Remove wishlist item |
+| Cart | POST | /api/cart | Add to cart |
+| Cart | GET | /api/cart | Get cart |
+| Cart | PUT | /api/cart/:id | Update quantity |
+| Cart | DELETE | /api/cart/:id | Remove cart item |
+
+
+
+backend folder structure
+
+backend/
+│
+├── src/
+│   │
+│   ├── config/
+│   │   └── db.js
+│   │
+│   ├── modules/
+│   │   │
+│   │   ├── user/
+│   │   │   ├── user.controller.js
+│   │   │   ├── user.service.js
+│   │   │   ├── user.route.js
+│   │   │   └── user.validation.js
+│   │   │
+│   │   ├── product/
+│   │   │   ├── product.controller.js
+│   │   │   ├── product.service.js
+│   │   │   ├── product.route.js
+│   │   │   └── product.validation.js
+│   │   │
+│   │   ├── category/
+│   │   │   ├── category.controller.js
+│   │   │   ├── category.service.js
+│   │   │   ├── category.route.js
+│   │   │   └── category.validation.js
+│   │   │
+│   │   ├── wishlist/
+│   │   │   ├── wishlist.controller.js
+│   │   │   ├── wishlist.service.js
+│   │   │   ├── wishlist.route.js
+│   │   │   └── wishlist.validation.js
+│   │   │
+│   │   ├── cart/
+│   │   │   ├── cart.controller.js
+│   │   │   ├── cart.service.js
+│   │   │   ├── cart.route.js
+│   │   │   └── cart.validation.js
+│   │   │
+│   │   └── banner/
+│   │       ├── banner.controller.js
+│   │       ├── banner.service.js
+│   │       ├── banner.route.js
+│   │       └── banner.validation.js
+│   │
+│   ├── middleware/
+│   │   ├── auth.middleware.js
+│   │   └── error.middleware.js
+│   │
+│   ├── app.js
+│   └── server.js
+│
+├── .env
+├── .gitignore
+└── package.json
