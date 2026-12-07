@@ -1,6 +1,11 @@
 CREATE DATABASE IF NOT EXISTS `adida-db`;
 USE `adidas-db`;
 
+CREATE DATABASE IF NOT EXISTS `adidas-db`;
+CREATE USER IF NOT EXISTS 'adidas-admin'@'localhost' IDENTIFIED BY '123456789';
+GRANT ALL PRIVILEGES ON `adidas-db`.* TO 'adidas-admin'@'localhost';
+FLUSH PRIVILEGES;
+
 CREATE TABLE IF NOT EXISTS products (
 id INT AUTO_INCREMENT PRIMARY KEY,
 product_name VARCHAR(100) NOT NULL,
