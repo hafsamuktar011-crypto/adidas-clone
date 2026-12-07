@@ -1,3 +1,4 @@
+import 'dotenv/config';
 import express from 'express';
 import { db } from './src/db/db.js';
 import { userRoutes } from './src/modules/user/user.routes.js';

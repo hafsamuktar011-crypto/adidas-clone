@@ -6,10 +6,10 @@ import { Statuscode } from 'http-status-codes';
 export const registerUserService=async(userData)=>{
 
     try{
-        const {first_name,second_name,email,password}=userData
+        const {first_name,last_name,email,password}=userData
         const userEmail=userData.email || process.env.DUMMY_EMAIL
  
-        const [existedUser]=await db.excute('SELECT id FROM users WHERE email=?',
+        const [existedUser]=await db.execute('SELECT id FROM users WHERE email=?',
             [email])
 
             if (existedUser.length>0){
