@@ -70,10 +70,6 @@ function Nav() {
   onClick={()=>{
        setOpenMenu(!openMenu)
   }}/>
-
-
-     
-
       </div>
     
         <img src={adidaslogo} alt="adidas logo" className="h-8" />

@@ -17,7 +17,7 @@ const [selectedColor, setSelectedColor] = useState("beige");
      <img
         src={shoe.images[selectedColor]}
         alt={shoe.name}
-        className='mx-auto '
+        className='mx-auto'
       />
      <p className='mt-4 font-bold'>{shoe.price}</p>
     <small>free shipping</small>
