@@ -1,12 +1,13 @@
 // --CREATE DATABASE IF NOT EXISTS `adidas_db`;
 // ---USE `adidas_db`;
+SET FOREIGN_KEY_CHECKS = 0;
 
---CREATE DATABASE IF NOT EXISTS `adidas_db`;
---CREATE USER IF NOT EXISTS 'adidas-admin'@'localhost' IDENTIFIED BY '123456789';
---GRANT ALL PRIVILEGES ON `adidas_db`.* TO 'adidas-admin'@'localhost';
---FLUSH PRIVILEGES;
+CREATE DATABASE IF NOT EXISTS `adidas_db`;
+CREATE USER IF NOT EXISTS 'adidas-admin'@'localhost' IDENTIFIED BY '123456789';
+GRANT ALL PRIVILEGES ON `adidas_db`.* TO 'adidas-admin'@'localhost';
+FLUSH PRIVILEGES;
 
----USE adidas_db;
+USE adidas_db;
 
 -- -----------------------------------------------------------------------------
 -- 1. Users Table
